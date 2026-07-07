@@ -1,3 +1,104 @@
-h1 {
-    color: red;
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
 }
+
+img {
+    max-width: 100%;
+}
+
+/* header {
+    background-color: azure;
+} */
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.nav-parent {
+    background-color: #fff8f3;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #474747;
+
+
+}
+
+.logo {
+    font-style: bold;
+    font-size: 32px;
+}
+
+.common-btn {
+    background-color: #fd6e0aFF;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.outline-btn {
+    background-color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 20px;
+    color: #fd6e0aFF;
+    border: 1px solid #fd6e0aFF;
+    cursor: pointer;
+}
+
+.hero-parent-root {
+ background-color: #fff8f3;
+}
+
+.hero-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+
+}
+
+.hero-left-p1 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.hero-left h2 {
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.hero-left-btn-parent {
+    margin-top: 12px;
+}
+
+
+/* .hero-right img {
+    width: 80%;
+    display: flex;
+    margin: 0 auto;
+} */
