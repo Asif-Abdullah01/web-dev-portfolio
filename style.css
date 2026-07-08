@@ -242,3 +242,87 @@ hr{
 .btn-primary:hover{
     background-color: #e55f00;
 }
+
+
+.my-amazing-parent {
+    text-align: center;
+}
+
+.gallery {
+    margin-top: 20px;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3,1fr);
+    grid-auto-rows: 250px;
+    grid-template-areas:
+    "one three five"
+    "two three six"
+    "two four six"
+  
+}
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+}
+
+
+.box-1 {
+    grid-area: one;
+}
+
+.box-2 {
+    grid-area: two;
+}
+
+.box-3 {
+    grid-area: three;
+}
+
+.box-4 {
+    grid-area: four;
+}
+
+.box-5 {
+    grid-area: five;
+}
+
+.box-6 {
+    grid-area: six;
+}
+
+
+/* Footer */
+footer {
+  align-items: center;
+  margin-top: 80px !important;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+  background-color: #fff8f3;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+footer form {
+    padding: 20px;
+}
+
+footer form input, textarea {
+    outline: none;
+    border: none;
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+
+.footer-left p {
+  margin: 15px 0;
+  color: #555;
+  line-height: 1.6;
+}
+
